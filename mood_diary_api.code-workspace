@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../../../xampp/htdocs/mood_diary_api"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
